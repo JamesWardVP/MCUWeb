@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T11:59:43.8479658Z",
+  "generatedAt": "2026-11-23T13:36:39.7642109Z",
   "region": "GB",
   "entries": {
     "blade-1998": {
@@ -1395,7 +1395,7 @@
       "imdbRating": null,
       "watch": null,
       "manualMatch": false,
-      "fetchedAt": "2026-10-19T09:17:01.2268631Z"
+      "fetchedAt": "2026-11-23T13:36:36.2500480Z"
     },
     "agents-of-s-h-i-e-l-d-s5-eps-1-19-dec-2017-may-2018": {
       "slug": "agents-of-s-h-i-e-l-d-s5-eps-1-19-dec-2017-may-2018",
@@ -1723,7 +1723,7 @@
       "imdbRating": null,
       "watch": null,
       "manualMatch": false,
-      "fetchedAt": "2026-10-19T09:17:01.6216828Z"
+      "fetchedAt": "2026-11-23T13:36:36.7686898Z"
     },
     "captain-marvel-mar-2019": {
       "slug": "captain-marvel-mar-2019",
@@ -2920,13 +2920,18 @@
       "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
       "releaseDate": "2026-10-13",
-      "tmdbRating": 8.841,
-      "tmdbVoteCount": 107,
+      "tmdbRating": 8.227,
+      "tmdbVoteCount": 569,
       "imdbId": "tt23112594",
-      "imdbRating": null,
-      "watch": null,
+      "imdbRating": 7.8,
+      "watch": {
+        "provider": "Disney Plus",
+        "logo": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png",
+        "type": "flatrate",
+        "link": "https://www.themoviedb.org/tv/213375-visionquest/watch?locale=GB"
+      },
       "manualMatch": false,
-      "fetchedAt": "2026-10-19T09:17:02.5334044Z"
+      "fetchedAt": "2026-11-23T13:36:37.6883491Z"
     },
     "x-men-97-s2-2026": {
       "slug": "x-men-97-s2-2026",
@@ -3044,24 +3049,24 @@
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "releaseDate": "2026-07-29",
-      "tmdbRating": 8.468,
-      "tmdbVoteCount": 5723,
+      "tmdbRating": 8.5,
+      "tmdbVoteCount": 7062,
       "imdbId": "tt22084616",
       "imdbRating": 8.0,
       "watch": {
+        "provider": "Apple TV Store",
         "logo": "https://image.tmdb.org/t/p/w92/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
         "type": "rent",
-        "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=GB",
-        "provider": "Apple TV Store"
+        "link": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/watch?locale=GB"
       },
       "manualMatch": false,
-      "fetchedAt": "2026-10-19T09:17:03.7820079Z"
+      "fetchedAt": "2026-11-23T13:36:38.3248943Z"
     },
     "avengers-endgame-encore-re-release-sep-25-2026": {
       "slug": "avengers-endgame-encore-re-release-sep-25-2026",
       "label": "Avengers: Endgame Encore (re-release, Sep 25 2026)",
       "matched": false,
-      "fetchedAt": "2026-10-19T09:17:04.3272017Z"
+      "fetchedAt": "2026-11-23T13:36:38.8861193Z"
     },
     "avengers-doomsday-dec-18-2026": {
       "slug": "avengers-doomsday-dec-18-2026",
@@ -3071,7 +3076,7 @@
       "tmdbId": 1003596,
       "title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tTMmREfhVd51CCg7GN73wL8cIoT.jpg",
       "releaseDate": "2026-12-16",
       "tmdbRating": 0.0,
       "tmdbVoteCount": 0,
@@ -3079,7 +3084,7 @@
       "imdbRating": null,
       "watch": null,
       "manualMatch": false,
-      "fetchedAt": "2026-10-19T09:17:04.9497324Z"
+      "fetchedAt": "2026-11-23T13:36:39.5125034Z"
     },
     "daredevil-born-again-s3-2027": {
       "slug": "daredevil-born-again-s3-2027",
